@@ -1,0 +1,6 @@
+{
+  "name": "ReporteVecinal MX — Clasificador CDMX",
+  "description": "Agente clasificador de reportes ciudadanos de la Ciudad de México que genera dictámenes JSON estructurados por categoría, urgencia, resumen técnico y datos de ubicación faltantes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
